@@ -1,0 +1,1329 @@
+{
+  "summary": {
+    "duplicate_rows": 0,
+    "missing_instrument_ids": 88,
+    "invalid_dates": 96,
+    "invalid_prices": 23,
+    "missing_counterparties": 33,
+    "same_buyer_and_seller": 0,
+    "missing_buyer": 11,
+    "missing_seller": 22
+  },
+  "issues": {
+    "duplicate_rows": [],
+    "missing_instrument_ids": [
+      {
+        "csv_row": 19,
+        "trade_id": "TRD-720749BCFB",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 76,
+        "trade_id": "TRD-7967F8F9F4",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 80,
+        "trade_id": "TRD-AB5A0D8B47",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 91,
+        "trade_id": "TRD-078DA7FDC2",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 98,
+        "trade_id": "TRD-D63B9FCD1B",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 100,
+        "trade_id": "TRD-85AE53856A",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 118,
+        "trade_id": "TRD-91E1FAA52F",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 138,
+        "trade_id": "TRD-6993FD49FB",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 139,
+        "trade_id": "TRD-1C56EDF126",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 148,
+        "trade_id": "TRD-F57A8EBD7A",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 149,
+        "trade_id": "TRD-B880601DA3",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 163,
+        "trade_id": "TRD-9534ED20AB",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 167,
+        "trade_id": "TRD-DA5066911A",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 195,
+        "trade_id": "TRD-03FA977A40",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 196,
+        "trade_id": "TRD-3C2CCB24D7",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 256,
+        "trade_id": "TRD-FA3DB7D139",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 264,
+        "trade_id": "TRD-A9300D4C69",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 305,
+        "trade_id": "TRD-347011A2A2",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 308,
+        "trade_id": "TRD-C99A2A8904",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 310,
+        "trade_id": "TRD-F8C618483C",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 314,
+        "trade_id": "TRD-7FD77B0536",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 327,
+        "trade_id": "TRD-DB71FE226D",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 329,
+        "trade_id": "TRD-F9ECC8073A",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 335,
+        "trade_id": "TRD-7D388C2EC8",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 346,
+        "trade_id": "TRD-9154483254",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 364,
+        "trade_id": "TRD-6A5BAB3463",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 372,
+        "trade_id": "TRD-9F7C5EFF60",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 380,
+        "trade_id": "TRD-17BEA0A650",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 382,
+        "trade_id": "TRD-11A06904D2",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 390,
+        "trade_id": "TRD-3C3E9D1599",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 418,
+        "trade_id": "TRD-B980B873BA",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 419,
+        "trade_id": "TRD-27AD1B41EC",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 431,
+        "trade_id": "TRD-F079DE1224",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 435,
+        "trade_id": "TRD-0687C86198",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 441,
+        "trade_id": "TRD-E4DCEFA22C",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 448,
+        "trade_id": "TRD-F572DC3A00",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 450,
+        "trade_id": "TRD-141868F91B",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 452,
+        "trade_id": "TRD-D26717234F",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 477,
+        "trade_id": "TRD-B8A7383DC6",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 491,
+        "trade_id": "TRD-4BA1926C93",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 495,
+        "trade_id": "TRD-720D4C6F04",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 510,
+        "trade_id": "TRD-E667FC488F",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 522,
+        "trade_id": "TRD-4D1F51DFB8",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 526,
+        "trade_id": "TRD-12FAA7125D",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 564,
+        "trade_id": "TRD-F0E64A85C7",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 585,
+        "trade_id": "TRD-3F87FBD02F",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 622,
+        "trade_id": "TRD-CFC2A0779F",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 635,
+        "trade_id": "TRD-48D2EB54F0",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 639,
+        "trade_id": "TRD-D007BA4A58",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 649,
+        "trade_id": "TRD-D0AAB91DF2",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 651,
+        "trade_id": "TRD-02FF0B5F71",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 662,
+        "trade_id": "TRD-FB584C87C5",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 670,
+        "trade_id": "TRD-811C8052BC",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 685,
+        "trade_id": "TRD-DD772117C3",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 691,
+        "trade_id": "TRD-66EDC0A211",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 697,
+        "trade_id": "TRD-CF0429B1F3",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 710,
+        "trade_id": "TRD-B5B674F51A",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 712,
+        "trade_id": "TRD-AC6F79286A",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 713,
+        "trade_id": "TRD-C855A8611E",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 723,
+        "trade_id": "TRD-5045FBE573",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 725,
+        "trade_id": "TRD-A044C6DC9B",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 726,
+        "trade_id": "TRD-C51F0AFD1D",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 762,
+        "trade_id": "TRD-E14D32D7B6",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 766,
+        "trade_id": "TRD-9C288BB46E",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 767,
+        "trade_id": "TRD-EF0B151DA4",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 770,
+        "trade_id": "TRD-800FD141E4",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 792,
+        "trade_id": "TRD-1320BE3CFD",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 793,
+        "trade_id": "TRD-2874D728BB",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 811,
+        "trade_id": "TRD-813907ED40",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 823,
+        "trade_id": "TRD-4CE702550A",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 830,
+        "trade_id": "TRD-786D61EC18",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 832,
+        "trade_id": "TRD-FFC17108F1",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 833,
+        "trade_id": "TRD-B4FFB684B1",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 839,
+        "trade_id": "TRD-9A2FC5EAB5",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 854,
+        "trade_id": "TRD-FB3C65B0B3",
+        "instrument_id": "",
+        "instrument_type": "ETF"
+      },
+      {
+        "csv_row": 856,
+        "trade_id": "TRD-DCAAA3EE8C",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 857,
+        "trade_id": "TRD-AA16C7EC99",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 862,
+        "trade_id": "TRD-1D753EA71B",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 930,
+        "trade_id": "TRD-F6C70CFB60",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 937,
+        "trade_id": "TRD-98A2273EC4",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 951,
+        "trade_id": "TRD-E8B238D669",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 952,
+        "trade_id": "TRD-0CC38D140C",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 953,
+        "trade_id": "TRD-64C6A46971",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 963,
+        "trade_id": "TRD-B5421526D9",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 968,
+        "trade_id": "TRD-0F7D6AADC2",
+        "instrument_id": "",
+        "instrument_type": "Bond"
+      },
+      {
+        "csv_row": 975,
+        "trade_id": "TRD-11EEF4637C",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 982,
+        "trade_id": "TRD-A6985BECF4",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      },
+      {
+        "csv_row": 988,
+        "trade_id": "TRD-996D3D14DD",
+        "instrument_id": "",
+        "instrument_type": "Equity"
+      }
+    ],
+    "invalid_dates": [
+      {
+        "trade_id": "TRD-16C916D492",
+        "trade_date": "10-06-2025"
+      },
+      {
+        "trade_id": "TRD-8A4C365F43",
+        "trade_date": "04/04/2025"
+      },
+      {
+        "trade_id": "TRD-730E0352A3",
+        "trade_date": "02-23-2026"
+      },
+      {
+        "trade_id": "TRD-D8B86F9115",
+        "trade_date": "03-24-2026"
+      },
+      {
+        "trade_id": "TRD-7579F81DDC",
+        "trade_date": "13/02/2025"
+      },
+      {
+        "trade_id": "TRD-CCF668CBEE",
+        "trade_date": "06-08-2025"
+      },
+      {
+        "trade_id": "TRD-A7475CF2CB",
+        "trade_date": "25/11/2025"
+      },
+      {
+        "trade_id": "TRD-80644CAA17",
+        "trade_date": "2025.04.06"
+      },
+      {
+        "trade_id": "TRD-B509852A0F",
+        "trade_date": "18/04/2026"
+      },
+      {
+        "trade_id": "TRD-D007BA4A58",
+        "trade_date": "04-03-2025"
+      },
+      {
+        "trade_id": "TRD-3FE158E4CF",
+        "trade_date": "05-20-2025"
+      },
+      {
+        "trade_id": "TRD-886A2A792F",
+        "trade_date": "12/02/2026"
+      },
+      {
+        "trade_id": "TRD-7B3A0F77B2",
+        "trade_date": "01/03/2025"
+      },
+      {
+        "trade_id": "TRD-01B4EC963A",
+        "trade_date": "12-14-2025"
+      },
+      {
+        "trade_id": "TRD-F0679E9D65",
+        "trade_date": "10-16-2025"
+      },
+      {
+        "trade_id": "TRD-6F19E692A0",
+        "trade_date": "03/12/2025"
+      },
+      {
+        "trade_id": "TRD-A1E018DE61",
+        "trade_date": "2025.09.25"
+      },
+      {
+        "trade_id": "TRD-E4197B7BEF",
+        "trade_date": "04-12-2025"
+      },
+      {
+        "trade_id": "TRD-29F0AE163D",
+        "trade_date": "2026.01.15"
+      },
+      {
+        "trade_id": "TRD-D479742441",
+        "trade_date": "05-10-2026"
+      },
+      {
+        "trade_id": "TRD-A2F9014EDC",
+        "trade_date": "06-12-2025"
+      },
+      {
+        "trade_id": "TRD-135AAF2005",
+        "trade_date": "2025.04.20"
+      },
+      {
+        "trade_id": "TRD-C657CF3C9B",
+        "trade_date": "02-20-2026"
+      },
+      {
+        "trade_id": "TRD-13F11FC005",
+        "trade_date": "2026.01.24"
+      },
+      {
+        "trade_id": "TRD-8100043418",
+        "trade_date": "05-03-2025"
+      },
+      {
+        "trade_id": "TRD-EF1BAD84A9",
+        "trade_date": "17/10/2025"
+      },
+      {
+        "trade_id": "TRD-575230F799",
+        "trade_date": "2025.10.27"
+      },
+      {
+        "trade_id": "TRD-5D4C4423EE",
+        "trade_date": "2025.03.10"
+      },
+      {
+        "trade_id": "TRD-FA3DB7D139",
+        "trade_date": "07-11-2025"
+      },
+      {
+        "trade_id": "TRD-298D4BFB02",
+        "trade_date": "04/07/2025"
+      },
+      {
+        "trade_id": "TRD-58F46862D5",
+        "trade_date": "06-06-2025"
+      },
+      {
+        "trade_id": "TRD-624395BED3",
+        "trade_date": "05-26-2026"
+      },
+      {
+        "trade_id": "TRD-2DC3143073",
+        "trade_date": "22/12/2025"
+      },
+      {
+        "trade_id": "TRD-CFB2A56795",
+        "trade_date": "2025.07.23"
+      },
+      {
+        "trade_id": "TRD-F1727A6F15",
+        "trade_date": "12-12-2025"
+      },
+      {
+        "trade_id": "TRD-30A42D28E5",
+        "trade_date": "09-13-2025"
+      },
+      {
+        "trade_id": "TRD-3B6C57FEDA",
+        "trade_date": "04-15-2026"
+      },
+      {
+        "trade_id": "TRD-F9ECC8073A",
+        "trade_date": "01-10-2025"
+      },
+      {
+        "trade_id": "TRD-7D388C2EC8",
+        "trade_date": "09-22-2025"
+      },
+      {
+        "trade_id": "TRD-C4D2421C4C",
+        "trade_date": "2025.11.21"
+      },
+      {
+        "trade_id": "TRD-DB842380B9",
+        "trade_date": "05-20-2026"
+      },
+      {
+        "trade_id": "TRD-4D25F27C8B",
+        "trade_date": "2025.03.16"
+      },
+      {
+        "trade_id": "TRD-DC8045EC56",
+        "trade_date": "04-12-2026"
+      },
+      {
+        "trade_id": "TRD-C0BCF3E901",
+        "trade_date": "2026.01.10"
+      },
+      {
+        "trade_id": "TRD-E0AD995395",
+        "trade_date": "02-13-2025"
+      },
+      {
+        "trade_id": "TRD-E0ADAC5E21",
+        "trade_date": "12-17-2025"
+      },
+      {
+        "trade_id": "TRD-73C407D3F2",
+        "trade_date": "06-19-2025"
+      },
+      {
+        "trade_id": "TRD-39DB7A8806",
+        "trade_date": "17/06/2026"
+      },
+      {
+        "trade_id": "TRD-04D7D8B91B",
+        "trade_date": "26/08/2025"
+      },
+      {
+        "trade_id": "TRD-219F207A97",
+        "trade_date": "2026.02.17"
+      },
+      {
+        "trade_id": "TRD-6D906BD074",
+        "trade_date": "01-25-2026"
+      },
+      {
+        "trade_id": "TRD-82AA188CCA",
+        "trade_date": "2026.03.07"
+      },
+      {
+        "trade_id": "TRD-7E1523B720",
+        "trade_date": "24/01/2025"
+      },
+      {
+        "trade_id": "TRD-A976B6B206",
+        "trade_date": "2025.03.05"
+      },
+      {
+        "trade_id": "TRD-16D3727C3A",
+        "trade_date": "14/05/2026"
+      },
+      {
+        "trade_id": "TRD-08A178221C",
+        "trade_date": "2025.03.25"
+      },
+      {
+        "trade_id": "TRD-C3017C9ED6",
+        "trade_date": "2025.02.24"
+      },
+      {
+        "trade_id": "TRD-E4E735F870",
+        "trade_date": "23/07/2025"
+      },
+      {
+        "trade_id": "TRD-B33DD1DBB5",
+        "trade_date": "02/05/2025"
+      },
+      {
+        "trade_id": "TRD-CC67352624",
+        "trade_date": "27/02/2025"
+      },
+      {
+        "trade_id": "TRD-2D30FEBA2A",
+        "trade_date": "07-16-2025"
+      },
+      {
+        "trade_id": "TRD-417BBC40BE",
+        "trade_date": "2025.06.06"
+      },
+      {
+        "trade_id": "TRD-3F87FBD02F",
+        "trade_date": "08/08/2025"
+      },
+      {
+        "trade_id": "TRD-D28E8E7268",
+        "trade_date": "2026.04.11"
+      },
+      {
+        "trade_id": "TRD-5416C3F54A",
+        "trade_date": "2025.11.22"
+      },
+      {
+        "trade_id": "TRD-29ACA55B46",
+        "trade_date": "06-07-2026"
+      },
+      {
+        "trade_id": "TRD-CFC2A0779F",
+        "trade_date": "11/03/2026"
+      },
+      {
+        "trade_id": "TRD-6EBFC462BC",
+        "trade_date": "2026.01.02"
+      },
+      {
+        "trade_id": "TRD-AACDEB33B5",
+        "trade_date": "2026.02.24"
+      },
+      {
+        "trade_id": "TRD-6D912BE655",
+        "trade_date": "2026.02.10"
+      },
+      {
+        "trade_id": "TRD-0A6691B92A",
+        "trade_date": "11-22-2025"
+      },
+      {
+        "trade_id": "TRD-34D858B76F",
+        "trade_date": "09/07/2025"
+      },
+      {
+        "trade_id": "TRD-A0EB99EDA8",
+        "trade_date": "05-13-2025"
+      },
+      {
+        "trade_id": "TRD-B5B674F51A",
+        "trade_date": "2025.06.09"
+      },
+      {
+        "trade_id": "TRD-5193EBF6B2",
+        "trade_date": "2025.10.18"
+      },
+      {
+        "trade_id": "TRD-E9CFF12437",
+        "trade_date": "25/11/2025"
+      },
+      {
+        "trade_id": "TRD-F9A07F1800",
+        "trade_date": "08/03/2026"
+      },
+      {
+        "trade_id": "TRD-1320BE3CFD",
+        "trade_date": "2025.03.24"
+      },
+      {
+        "trade_id": "TRD-2874D728BB",
+        "trade_date": "2026.04.27"
+      },
+      {
+        "trade_id": "TRD-9B7E96BCF6",
+        "trade_date": "01-12-2025"
+      },
+      {
+        "trade_id": "TRD-0586C35A2D",
+        "trade_date": "11/05/2026"
+      },
+      {
+        "trade_id": "TRD-F7DD506A18",
+        "trade_date": "17/03/2026"
+      },
+      {
+        "trade_id": "TRD-4C4D14F3C8",
+        "trade_date": "2026.03.18"
+      },
+      {
+        "trade_id": "TRD-9F41AB9297",
+        "trade_date": "10-31-2025"
+      },
+      {
+        "trade_id": "TRD-93887684EA",
+        "trade_date": "12/07/2025"
+      },
+      {
+        "trade_id": "TRD-2F2558673D",
+        "trade_date": "15/06/2026"
+      },
+      {
+        "trade_id": "TRD-A3C1ACFB85",
+        "trade_date": "27/02/2026"
+      },
+      {
+        "trade_id": "TRD-44D787991E",
+        "trade_date": "07/06/2025"
+      },
+      {
+        "trade_id": "TRD-51E921EDE5",
+        "trade_date": "2025.09.04"
+      },
+      {
+        "trade_id": "TRD-B504BCEABE",
+        "trade_date": "2025.03.07"
+      },
+      {
+        "trade_id": "TRD-46EB3780E4",
+        "trade_date": "02/07/2025"
+      },
+      {
+        "trade_id": "TRD-0CC38D140C",
+        "trade_date": "04-13-2025"
+      },
+      {
+        "trade_id": "TRD-FA4FBC008C",
+        "trade_date": "15/02/2025"
+      },
+      {
+        "trade_id": "TRD-1822448A40",
+        "trade_date": "2025.10.02"
+      },
+      {
+        "trade_id": "TRD-54C5CC3D7B",
+        "trade_date": "2026.02.26"
+      },
+      {
+        "trade_id": "TRD-FB8905ADB6",
+        "trade_date": "2026.05.27"
+      }
+    ],
+    "invalid_prices": [
+      {
+        "trade_id": "TRD-B5C67EA2F2",
+        "price": "-190.81"
+      },
+      {
+        "trade_id": "TRD-1DDC4B29F0",
+        "price": "-304.22"
+      },
+      {
+        "trade_id": "TRD-1EF5A55D19",
+        "price": "-74.58"
+      },
+      {
+        "trade_id": "TRD-08DCEE0C37",
+        "price": "-430.03"
+      },
+      {
+        "trade_id": "TRD-8100043418",
+        "price": "-355.43"
+      },
+      {
+        "trade_id": "TRD-02E9B0C345",
+        "price": "-364.48"
+      },
+      {
+        "trade_id": "TRD-8C219AE0C8",
+        "price": "-62.14"
+      },
+      {
+        "trade_id": "TRD-C99A2A8904",
+        "price": "-112.16"
+      },
+      {
+        "trade_id": "TRD-F781D99316",
+        "price": "-275.81"
+      },
+      {
+        "trade_id": "TRD-A4FC0DD226",
+        "price": "-316.97"
+      },
+      {
+        "trade_id": "TRD-7F15737588",
+        "price": "-133.92"
+      },
+      {
+        "trade_id": "TRD-4906B1BA99",
+        "price": "-46.44"
+      },
+      {
+        "trade_id": "TRD-3778A00388",
+        "price": "-59.16"
+      },
+      {
+        "trade_id": "TRD-F22687B610",
+        "price": "-497.46"
+      },
+      {
+        "trade_id": "TRD-6059B6B757",
+        "price": "-146.3"
+      },
+      {
+        "trade_id": "TRD-90414C746B",
+        "price": "-353.7"
+      },
+      {
+        "trade_id": "TRD-137A05BDD7",
+        "price": "-35.18"
+      },
+      {
+        "trade_id": "TRD-CA390E47AD",
+        "price": "-134.18"
+      },
+      {
+        "trade_id": "TRD-D99EA7794C",
+        "price": "-92.79"
+      },
+      {
+        "trade_id": "TRD-D493B191AF",
+        "price": "-282.7"
+      },
+      {
+        "trade_id": "TRD-03EDEEC32B",
+        "price": "-448.67"
+      },
+      {
+        "trade_id": "TRD-51E921EDE5",
+        "price": "-403.01"
+      },
+      {
+        "trade_id": "TRD-E185850E99",
+        "price": "-369.51"
+      }
+    ],
+    "missing_counterparties": [
+      {
+        "trade_id": "TRD-60EFFFF685",
+        "buyer": "Sterling Market Partners",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-B462A61218",
+        "buyer": "Claridge Securities",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-95249CBB88",
+        "buyer": "",
+        "seller": "Vantage Securities Inc"
+      },
+      {
+        "trade_id": "TRD-8FFA9BC231",
+        "buyer": "",
+        "seller": "Solaris Brokerage LLC"
+      },
+      {
+        "trade_id": "TRD-9DE1773C1F",
+        "buyer": "",
+        "seller": "Harlow Securities"
+      },
+      {
+        "trade_id": "TRD-BCA28E2791",
+        "buyer": "",
+        "seller": "Fairview Financial Inc"
+      },
+      {
+        "trade_id": "TRD-8E10F81A9B",
+        "buyer": "Thornfield Brokers Inc",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-CAA7946C82",
+        "buyer": "Orion Market Makers",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-7D388C2EC8",
+        "buyer": "Claridge Securities",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-35AC84B31B",
+        "buyer": "",
+        "seller": "Harlow Securities"
+      },
+      {
+        "trade_id": "TRD-11A06904D2",
+        "buyer": "Colborne Capital LLC",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-2E4CF66ABB",
+        "buyer": "Irongate Trading Co",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-3C3E9D1599",
+        "buyer": "",
+        "seller": "Solaris Brokerage LLC"
+      },
+      {
+        "trade_id": "TRD-9F7B17D6B7",
+        "buyer": "",
+        "seller": "Atlas Trading Group"
+      },
+      {
+        "trade_id": "TRD-021ECF3556",
+        "buyer": "Colborne Capital LLC",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-6410931009",
+        "buyer": "Crestwood Financial Group",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-02D02F5FEB",
+        "buyer": "",
+        "seller": "Claridge Securities"
+      },
+      {
+        "trade_id": "TRD-2B9E0316D6",
+        "buyer": "Solaris Brokerage LLC",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-CA4D89ACB8",
+        "buyer": "",
+        "seller": "Vantage Securities Inc"
+      },
+      {
+        "trade_id": "TRD-CC67352624",
+        "buyer": "Pinnacle Trade Partners",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-BFDE1F21C4",
+        "buyer": "",
+        "seller": "Atlas Trading Group"
+      },
+      {
+        "trade_id": "TRD-417BBC40BE",
+        "buyer": "Meridian Prime Brokers",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-D545DA1E71",
+        "buyer": "Fairview Financial Inc",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-237C6A8ED3",
+        "buyer": "",
+        "seller": "Redstone Financial Corp"
+      },
+      {
+        "trade_id": "TRD-6B7542C335",
+        "buyer": "Atlas Trading Group",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-5193EBF6B2",
+        "buyer": "Pinnacle Trade Partners",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-137A05BDD7",
+        "buyer": "Harlow Securities",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-DCAAA3EE8C",
+        "buyer": "Crestwood Financial Group",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-768ED941EF",
+        "buyer": "Redstone Financial Corp",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-79AA3C1F5B",
+        "buyer": "Crestwood Financial Group",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-DD85F376F2",
+        "buyer": "Thornfield Brokers Inc",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-4B4AD3E035",
+        "buyer": "Sterling Market Partners",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-01CCB1EB82",
+        "buyer": "Altus Capital LLC",
+        "seller": ""
+      }
+    ],
+    "same_buyer_and_seller": [],
+    "missing_buyer": [
+      {
+        "trade_id": "TRD-95249CBB88",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-8FFA9BC231",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-9DE1773C1F",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-BCA28E2791",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-35AC84B31B",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-3C3E9D1599",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-9F7B17D6B7",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-02D02F5FEB",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-CA4D89ACB8",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-BFDE1F21C4",
+        "buyer": ""
+      },
+      {
+        "trade_id": "TRD-237C6A8ED3",
+        "buyer": ""
+      }
+    ],
+    "missing_seller": [
+      {
+        "trade_id": "TRD-60EFFFF685",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-B462A61218",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-8E10F81A9B",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-CAA7946C82",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-7D388C2EC8",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-11A06904D2",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-2E4CF66ABB",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-021ECF3556",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-6410931009",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-2B9E0316D6",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-CC67352624",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-417BBC40BE",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-D545DA1E71",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-6B7542C335",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-5193EBF6B2",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-137A05BDD7",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-DCAAA3EE8C",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-768ED941EF",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-79AA3C1F5B",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-DD85F376F2",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-4B4AD3E035",
+        "seller": ""
+      },
+      {
+        "trade_id": "TRD-01CCB1EB82",
+        "seller": ""
+      }
+    ]
+  }
+}
