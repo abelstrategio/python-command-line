@@ -12,6 +12,7 @@ A Python command-line tool that checks Meridian trade CSV data and produces an i
 In PowerShell, go to the project folder and install the command:
 
 `cd "C:\Users\abelb\Week1- Strategio"`
+
 `python -m pip install -e .`
 
 
