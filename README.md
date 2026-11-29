@@ -29,7 +29,8 @@ meridian --validate --trades "C:\path\trades.csv" --reference "C:\path\reference
 
 The report and log paths can also be specified with --report and --log.
 
-Output files
+##Output files
+
 validation_report.json — issues grouped by type.
 validation_errors.log — configured error log.
 meridian_trades_cleaned.csv — rows that pass the checks, saved beside the trade CSV.
@@ -37,6 +38,8 @@ The cleaned file excludes invalid rows and extra copies of exact duplicate rows.
 
 
 The cleaned file excludes invalid rows and extra copies of exact duplicate rows. It does not guess how to correct invalid data.
+
+##Run Tests
 
 Run the unit tests
 From the project folder:
