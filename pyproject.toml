@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meridian-validator"
+version = "0.1.0"
+dependencies = ["pandas"]
+
+[project.scripts]
+meridian = "meridian_cli:main"
+
+[tool.setuptools]
+py-modules = ["meridian_cli", "validation", "loderCSV", "report"]

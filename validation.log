@@ -1,0 +1,335 @@
+2026-11-25 13:25:06,186 ERROR CSV row 5 | trade_id=TRD-60EFFFF685 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 27 | trade_id=TRD-94E3AB7E4C | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 33 | trade_id=TRD-D99EA7794C | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 47 | trade_id=TRD-94E3AB7E4C | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 52 | trade_id=TRD-A7475CF2CB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 68 | trade_id=TRD-224FFE5FD8 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 71 | trade_id=TRD-1834AAE907 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 82 | trade_id=TRD-2EDDE19CBB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 84 | trade_id=TRD-D007BA4A58 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,186 ERROR CSV row 89 | trade_id=TRD-D4E4760E10 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 91 | trade_id=TRD-078DA7FDC2 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 92 | trade_id=TRD-BCBF071161 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 96 | trade_id=TRD-224FFE5FD8 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 104 | trade_id=TRD-36B4DDD0EF | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 119 | trade_id=TRD-078DA7FDC2 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 125 | trade_id=TRD-5FDF44EDFB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 130 | trade_id=TRD-061D741D4D | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 138 | trade_id=TRD-6993FD49FB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 173 | trade_id=TRD-8627577100 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 190 | trade_id=TRD-8E10F81A9B | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 213 | trade_id=TRD-F66B07ED4E | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 214 | trade_id=TRD-8627577100 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,187 ERROR CSV row 231 | trade_id=TRD-39D4714D35 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 234 | trade_id=TRD-56899FC68D | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 238 | trade_id=TRD-57FF27CA28 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 262 | trade_id=TRD-E667FC488F | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 266 | trade_id=TRD-88BD62CCE6 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 270 | trade_id=TRD-061D741D4D | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 271 | trade_id=TRD-58F46862D5 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 274 | trade_id=TRD-B168D49324 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 277 | trade_id=TRD-3B43F23DBE | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 290 | trade_id=TRD-3B43F23DBE | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,188 ERROR CSV row 296 | trade_id=TRD-EBD9E2C218 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 297 | trade_id=TRD-64B02046A2 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 305 | trade_id=TRD-347011A2A2 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 316 | trade_id=TRD-90B6A7E25D | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 358 | trade_id=TRD-0687C86198 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 368 | trade_id=TRD-8E10F81A9B | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 379 | trade_id=TRD-2EDDE19CBB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 392 | trade_id=TRD-A45E36A4FA | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 395 | trade_id=TRD-58F46862D5 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 404 | trade_id=TRD-A2F955E843 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 425 | trade_id=TRD-C855A8611E | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 426 | trade_id=TRD-88BD62CCE6 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 435 | trade_id=TRD-0687C86198 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 447 | trade_id=TRD-64B02046A2 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,189 ERROR CSV row 466 | trade_id=TRD-2EDDE19CBB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 468 | trade_id=TRD-C3017C9ED6 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 489 | trade_id=TRD-A45E36A4FA | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 510 | trade_id=TRD-E667FC488F | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 511 | trade_id=TRD-C3017C9ED6 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 540 | trade_id=TRD-B029E17BEE | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 545 | trade_id=TRD-4739118884 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 553 | trade_id=TRD-7F72751126 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 565 | trade_id=TRD-A7475CF2CB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 590 | trade_id=TRD-3696E4CFD7 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 611 | trade_id=TRD-B029E17BEE | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 637 | trade_id=TRD-5C6213EFCF | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 639 | trade_id=TRD-D007BA4A58 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 646 | trade_id=TRD-7F72751126 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,190 ERROR CSV row 650 | trade_id=TRD-03EDEEC32B | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 684 | trade_id=TRD-60EFFFF685 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 688 | trade_id=TRD-5045FBE573 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 713 | trade_id=TRD-C855A8611E | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 721 | trade_id=TRD-4739118884 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 723 | trade_id=TRD-5045FBE573 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 732 | trade_id=TRD-5C6213EFCF | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 741 | trade_id=TRD-2F36C6E2F6 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 764 | trade_id=TRD-36B4DDD0EF | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 777 | trade_id=TRD-A7475CF2CB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 787 | trade_id=TRD-DCAAA3EE8C | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 806 | trade_id=TRD-2F36C6E2F6 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 812 | trade_id=TRD-1834AAE907 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,191 ERROR CSV row 814 | trade_id=TRD-F66B07ED4E | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 818 | trade_id=TRD-EBD9E2C218 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 821 | trade_id=TRD-6993FD49FB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 836 | trade_id=TRD-D99EA7794C | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 838 | trade_id=TRD-B168D49324 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 856 | trade_id=TRD-DCAAA3EE8C | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 869 | trade_id=TRD-57FF27CA28 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 876 | trade_id=TRD-3696E4CFD7 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 885 | trade_id=TRD-5A74BFF82F | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 892 | trade_id=TRD-03EDEEC32B | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 893 | trade_id=TRD-0F237667B1 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 897 | trade_id=TRD-347011A2A2 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 915 | trade_id=TRD-D4E4760E10 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 917 | trade_id=TRD-0F237667B1 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,192 ERROR CSV row 955 | trade_id=TRD-A2F955E843 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,193 ERROR CSV row 956 | trade_id=TRD-5FDF44EDFB | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,193 ERROR CSV row 961 | trade_id=TRD-5A74BFF82F | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,193 ERROR CSV row 971 | trade_id=TRD-BCBF071161 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,193 ERROR CSV row 984 | trade_id=TRD-90B6A7E25D | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,193 ERROR CSV row 998 | trade_id=TRD-39D4714D35 | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,193 ERROR CSV row 1001 | trade_id=TRD-56899FC68D | field=trade_id | Trade ID is reused
+2026-11-25 13:25:06,193 ERROR CSV row 19 | trade_id=TRD-720749BCFB | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,193 ERROR CSV row 76 | trade_id=TRD-7967F8F9F4 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,193 ERROR CSV row 80 | trade_id=TRD-AB5A0D8B47 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,193 ERROR CSV row 91 | trade_id=TRD-078DA7FDC2 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,193 ERROR CSV row 98 | trade_id=TRD-D63B9FCD1B | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,193 ERROR CSV row 100 | trade_id=TRD-85AE53856A | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,193 ERROR CSV row 118 | trade_id=TRD-91E1FAA52F | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,193 ERROR CSV row 138 | trade_id=TRD-6993FD49FB | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 139 | trade_id=TRD-1C56EDF126 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 148 | trade_id=TRD-F57A8EBD7A | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 149 | trade_id=TRD-B880601DA3 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 163 | trade_id=TRD-9534ED20AB | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 167 | trade_id=TRD-DA5066911A | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 195 | trade_id=TRD-03FA977A40 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 196 | trade_id=TRD-3C2CCB24D7 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 256 | trade_id=TRD-FA3DB7D139 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 264 | trade_id=TRD-A9300D4C69 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 305 | trade_id=TRD-347011A2A2 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 308 | trade_id=TRD-C99A2A8904 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 310 | trade_id=TRD-F8C618483C | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,194 ERROR CSV row 314 | trade_id=TRD-7FD77B0536 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 327 | trade_id=TRD-DB71FE226D | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 329 | trade_id=TRD-F9ECC8073A | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 335 | trade_id=TRD-7D388C2EC8 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 346 | trade_id=TRD-9154483254 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 364 | trade_id=TRD-6A5BAB3463 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 372 | trade_id=TRD-9F7C5EFF60 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 380 | trade_id=TRD-17BEA0A650 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 382 | trade_id=TRD-11A06904D2 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 390 | trade_id=TRD-3C3E9D1599 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 418 | trade_id=TRD-B980B873BA | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 419 | trade_id=TRD-27AD1B41EC | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,195 ERROR CSV row 431 | trade_id=TRD-F079DE1224 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 435 | trade_id=TRD-0687C86198 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 441 | trade_id=TRD-E4DCEFA22C | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 448 | trade_id=TRD-F572DC3A00 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 450 | trade_id=TRD-141868F91B | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 452 | trade_id=TRD-D26717234F | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 477 | trade_id=TRD-B8A7383DC6 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 491 | trade_id=TRD-4BA1926C93 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 495 | trade_id=TRD-720D4C6F04 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 510 | trade_id=TRD-E667FC488F | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 522 | trade_id=TRD-4D1F51DFB8 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 526 | trade_id=TRD-12FAA7125D | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 564 | trade_id=TRD-F0E64A85C7 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 585 | trade_id=TRD-3F87FBD02F | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 622 | trade_id=TRD-CFC2A0779F | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 635 | trade_id=TRD-48D2EB54F0 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,196 ERROR CSV row 639 | trade_id=TRD-D007BA4A58 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 649 | trade_id=TRD-D0AAB91DF2 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 651 | trade_id=TRD-02FF0B5F71 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 662 | trade_id=TRD-FB584C87C5 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 670 | trade_id=TRD-811C8052BC | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 685 | trade_id=TRD-DD772117C3 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 691 | trade_id=TRD-66EDC0A211 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 697 | trade_id=TRD-CF0429B1F3 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 710 | trade_id=TRD-B5B674F51A | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 712 | trade_id=TRD-AC6F79286A | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 713 | trade_id=TRD-C855A8611E | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 723 | trade_id=TRD-5045FBE573 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 725 | trade_id=TRD-A044C6DC9B | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,197 ERROR CSV row 726 | trade_id=TRD-C51F0AFD1D | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 762 | trade_id=TRD-E14D32D7B6 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 766 | trade_id=TRD-9C288BB46E | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 767 | trade_id=TRD-EF0B151DA4 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 770 | trade_id=TRD-800FD141E4 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 792 | trade_id=TRD-1320BE3CFD | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 793 | trade_id=TRD-2874D728BB | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 811 | trade_id=TRD-813907ED40 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 823 | trade_id=TRD-4CE702550A | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 830 | trade_id=TRD-786D61EC18 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 832 | trade_id=TRD-FFC17108F1 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 833 | trade_id=TRD-B4FFB684B1 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,198 ERROR CSV row 839 | trade_id=TRD-9A2FC5EAB5 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 854 | trade_id=TRD-FB3C65B0B3 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 856 | trade_id=TRD-DCAAA3EE8C | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 857 | trade_id=TRD-AA16C7EC99 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 862 | trade_id=TRD-1D753EA71B | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 930 | trade_id=TRD-F6C70CFB60 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 937 | trade_id=TRD-98A2273EC4 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 951 | trade_id=TRD-E8B238D669 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 952 | trade_id=TRD-0CC38D140C | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 953 | trade_id=TRD-64C6A46971 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 963 | trade_id=TRD-B5421526D9 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 968 | trade_id=TRD-0F7D6AADC2 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 975 | trade_id=TRD-11EEF4637C | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,199 ERROR CSV row 982 | trade_id=TRD-A6985BECF4 | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,200 ERROR CSV row 988 | trade_id=TRD-996D3D14DD | field=instrument_id | Instrument ID is missing
+2026-11-25 13:25:06,200 WARNING CSV row 6 | trade_id=TRD-16C916D492 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 8 | trade_id=TRD-8A4C365F43 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 11 | trade_id=TRD-730E0352A3 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 29 | trade_id=TRD-D8B86F9115 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 35 | trade_id=TRD-7579F81DDC | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 38 | trade_id=TRD-CCF668CBEE | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 52 | trade_id=TRD-A7475CF2CB | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 56 | trade_id=TRD-80644CAA17 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 72 | trade_id=TRD-B509852A0F | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 84 | trade_id=TRD-D007BA4A58 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 88 | trade_id=TRD-3FE158E4CF | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,200 WARNING CSV row 122 | trade_id=TRD-886A2A792F | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 124 | trade_id=TRD-7B3A0F77B2 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 127 | trade_id=TRD-01B4EC963A | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 131 | trade_id=TRD-F0679E9D65 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 140 | trade_id=TRD-6F19E692A0 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 152 | trade_id=TRD-A1E018DE61 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 159 | trade_id=TRD-E4197B7BEF | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 164 | trade_id=TRD-29F0AE163D | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 184 | trade_id=TRD-D479742441 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 188 | trade_id=TRD-A2F9014EDC | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 194 | trade_id=TRD-135AAF2005 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 215 | trade_id=TRD-C657CF3C9B | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 221 | trade_id=TRD-13F11FC005 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 223 | trade_id=TRD-8100043418 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 245 | trade_id=TRD-EF1BAD84A9 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,201 WARNING CSV row 248 | trade_id=TRD-575230F799 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 251 | trade_id=TRD-5D4C4423EE | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 256 | trade_id=TRD-FA3DB7D139 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 267 | trade_id=TRD-298D4BFB02 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 271 | trade_id=TRD-58F46862D5 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 298 | trade_id=TRD-624395BED3 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 300 | trade_id=TRD-2DC3143073 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 318 | trade_id=TRD-CFB2A56795 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 322 | trade_id=TRD-F1727A6F15 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 323 | trade_id=TRD-30A42D28E5 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 325 | trade_id=TRD-3B6C57FEDA | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 329 | trade_id=TRD-F9ECC8073A | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 335 | trade_id=TRD-7D388C2EC8 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,202 WARNING CSV row 342 | trade_id=TRD-C4D2421C4C | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 344 | trade_id=TRD-DB842380B9 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 349 | trade_id=TRD-4D25F27C8B | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 350 | trade_id=TRD-DC8045EC56 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 361 | trade_id=TRD-C0BCF3E901 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 396 | trade_id=TRD-E0AD995395 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 403 | trade_id=TRD-E0ADAC5E21 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 424 | trade_id=TRD-73C407D3F2 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 427 | trade_id=TRD-39DB7A8806 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 443 | trade_id=TRD-04D7D8B91B | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 444 | trade_id=TRD-219F207A97 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 445 | trade_id=TRD-6D906BD074 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 446 | trade_id=TRD-82AA188CCA | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 460 | trade_id=TRD-7E1523B720 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,203 WARNING CSV row 474 | trade_id=TRD-A976B6B206 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 482 | trade_id=TRD-16D3727C3A | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 490 | trade_id=TRD-08A178221C | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 511 | trade_id=TRD-C3017C9ED6 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 546 | trade_id=TRD-E4E735F870 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 555 | trade_id=TRD-B33DD1DBB5 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 558 | trade_id=TRD-CC67352624 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 574 | trade_id=TRD-2D30FEBA2A | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 579 | trade_id=TRD-417BBC40BE | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 585 | trade_id=TRD-3F87FBD02F | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 596 | trade_id=TRD-D28E8E7268 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 598 | trade_id=TRD-5416C3F54A | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 620 | trade_id=TRD-29ACA55B46 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 622 | trade_id=TRD-CFC2A0779F | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,204 WARNING CSV row 634 | trade_id=TRD-6EBFC462BC | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 648 | trade_id=TRD-AACDEB33B5 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 692 | trade_id=TRD-6D912BE655 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 696 | trade_id=TRD-0A6691B92A | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 701 | trade_id=TRD-34D858B76F | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 705 | trade_id=TRD-A0EB99EDA8 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 710 | trade_id=TRD-B5B674F51A | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 735 | trade_id=TRD-5193EBF6B2 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 761 | trade_id=TRD-E9CFF12437 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 775 | trade_id=TRD-F9A07F1800 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 792 | trade_id=TRD-1320BE3CFD | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 793 | trade_id=TRD-2874D728BB | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,205 WARNING CSV row 835 | trade_id=TRD-9B7E96BCF6 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 849 | trade_id=TRD-0586C35A2D | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 850 | trade_id=TRD-F7DD506A18 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 852 | trade_id=TRD-4C4D14F3C8 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 860 | trade_id=TRD-9F41AB9297 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 868 | trade_id=TRD-93887684EA | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 877 | trade_id=TRD-2F2558673D | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 888 | trade_id=TRD-A3C1ACFB85 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 898 | trade_id=TRD-44D787991E | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 911 | trade_id=TRD-51E921EDE5 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 913 | trade_id=TRD-B504BCEABE | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 920 | trade_id=TRD-46EB3780E4 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 952 | trade_id=TRD-0CC38D140C | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 958 | trade_id=TRD-FA4FBC008C | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 962 | trade_id=TRD-1822448A40 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,206 WARNING CSV row 964 | trade_id=TRD-54C5CC3D7B | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,207 WARNING CSV row 986 | trade_id=TRD-FB8905ADB6 | field=trade_date | Date is not in YYYY-MM-DD format
+2026-11-25 13:25:06,207 ERROR CSV row 25 | trade_id=TRD-B5C67EA2F2 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 44 | trade_id=TRD-1DDC4B29F0 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 145 | trade_id=TRD-1EF5A55D19 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 197 | trade_id=TRD-08DCEE0C37 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 223 | trade_id=TRD-8100043418 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 281 | trade_id=TRD-02E9B0C345 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 304 | trade_id=TRD-8C219AE0C8 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 308 | trade_id=TRD-C99A2A8904 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 381 | trade_id=TRD-F781D99316 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 434 | trade_id=TRD-A4FC0DD226 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 524 | trade_id=TRD-7F15737588 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 533 | trade_id=TRD-4906B1BA99 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,207 ERROR CSV row 582 | trade_id=TRD-3778A00388 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 708 | trade_id=TRD-F22687B610 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 733 | trade_id=TRD-6059B6B757 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 747 | trade_id=TRD-90414C746B | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 779 | trade_id=TRD-137A05BDD7 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 782 | trade_id=TRD-CA390E47AD | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 836 | trade_id=TRD-D99EA7794C | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 866 | trade_id=TRD-D493B191AF | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 892 | trade_id=TRD-03EDEEC32B | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 911 | trade_id=TRD-51E921EDE5 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 977 | trade_id=TRD-E185850E99 | field=price | Price is missing or outside the allowed range
+2026-11-25 13:25:06,208 ERROR CSV row 5 | trade_id=TRD-60EFFFF685 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,208 ERROR CSV row 45 | trade_id=TRD-B462A61218 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,208 ERROR CSV row 51 | trade_id=TRD-95249CBB88 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,208 ERROR CSV row 74 | trade_id=TRD-8FFA9BC231 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 83 | trade_id=TRD-9DE1773C1F | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 182 | trade_id=TRD-BCA28E2791 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 190 | trade_id=TRD-8E10F81A9B | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 303 | trade_id=TRD-CAA7946C82 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 335 | trade_id=TRD-7D388C2EC8 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 363 | trade_id=TRD-35AC84B31B | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 382 | trade_id=TRD-11A06904D2 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 384 | trade_id=TRD-2E4CF66ABB | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 390 | trade_id=TRD-3C3E9D1599 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 406 | trade_id=TRD-9F7B17D6B7 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 432 | trade_id=TRD-021ECF3556 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 453 | trade_id=TRD-6410931009 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 467 | trade_id=TRD-02D02F5FEB | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 503 | trade_id=TRD-2B9E0316D6 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,209 ERROR CSV row 550 | trade_id=TRD-CA4D89ACB8 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 558 | trade_id=TRD-CC67352624 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 563 | trade_id=TRD-BFDE1F21C4 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 579 | trade_id=TRD-417BBC40BE | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 589 | trade_id=TRD-D545DA1E71 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 694 | trade_id=TRD-237C6A8ED3 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 720 | trade_id=TRD-6B7542C335 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 735 | trade_id=TRD-5193EBF6B2 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 779 | trade_id=TRD-137A05BDD7 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 787 | trade_id=TRD-DCAAA3EE8C | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 796 | trade_id=TRD-768ED941EF | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 837 | trade_id=TRD-79AA3C1F5B | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 851 | trade_id=TRD-DD85F376F2 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,210 ERROR CSV row 973 | trade_id=TRD-4B4AD3E035 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,211 ERROR CSV row 987 | trade_id=TRD-01CCB1EB82 | field=buyer/seller | Buyer or seller is missing
+2026-11-25 13:25:06,211 INFO Validation complete: 334 issue(s) found.
